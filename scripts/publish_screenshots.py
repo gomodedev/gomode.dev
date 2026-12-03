@@ -21,7 +21,7 @@ SOURCE = REPOSITORIES / "gomode/e2e/screenshots/android"
 PRODUCT_CAPTURES = {
     f"{name}-{theme}.webp": REPOSITORIES / f"{source}-{theme}.webp"
     for name, source in (
-        ("caic-mobile", "caic/e2e/screenshots/frontend/mobile/overview-voice"),
+        ("caic-mobile", "caic/e2e/screenshots/frontend/mobile/voice-session"),
         ("caic-tasks", "caic/e2e/screenshots/frontend/desktop/overview-voice"),
         ("mddb-editor", "mddb/e2e/screenshots/docs/document-editor-voice"),
     )
