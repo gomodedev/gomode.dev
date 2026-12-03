@@ -23,7 +23,7 @@ PRODUCT_CAPTURES = {
     for name, source in (
         ("caic-mobile", "caic/e2e/screenshots/frontend/mobile/voice-session"),
         ("caic-tasks", "caic/e2e/screenshots/frontend/desktop/overview-voice"),
-        ("mddb-editor", "mddb/e2e/screenshots/docs/document-editor-voice"),
+        ("mddb-editor", "mddb/e2e/screenshots/docs/document-voice-session"),
     )
     for theme in ("light", "dark")
 }
