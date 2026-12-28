@@ -2,6 +2,14 @@
 
 This repository owns gomode.dev, a static product website hosted with Cloudflare Workers assets. The standalone [Go Mode repository](https://github.com/gomodedev/gomode) owns the Android shell, Go host contracts, browser integration, MCP/OAuth transport, voice gateway, and capture producer.
 
+## Last synced
+
+The page and its Go Mode captures were last reconciled against this upstream version. When updating, review `git log <hash>..HEAD` in gomode, then publish the captures before committing.
+
+| Repo | Tag | Commit | Date |
+|---|---|---|---|
+| gomode | v0.8.0 | `301cc72fe05220942ff9a0252c45ad73707ee184` | 2026-12-28 |
+
 ## Source and validation
 
 Read `/home/user/src/gomode/README.md` and the relevant implementation before changing product claims. Read current [Cloudflare documentation](https://developers.cloudflare.com/workers/static-assets/) before changing Worker configuration.
