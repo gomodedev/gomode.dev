@@ -278,7 +278,17 @@ h2 {
   width: 100%;
   height: auto;
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 8px;
+}
+.glasses-figure {
+  width: min(100%, 640px);
+  margin: 44px auto 0;
+}
+.glasses-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
 }
 .host-gallery {
   display: grid;

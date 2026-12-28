@@ -10,7 +10,7 @@ Install hooks with `scripts/install-git-hooks.sh` before changes. Run `pnpm run 
 
 ## Captures
 
-Go Mode produces native WebP captures in `e2e/screenshots/android`. Real host frontend captures come from caic’s `e2e/screenshots/frontend` and mddb’s `e2e/screenshots/docs`; these use sample data from their screenshot suites. Publish the captures `public/index.html` references with `uv run --locked python scripts/publish_screenshots.py` from this website checkout. `public/favicon.svg` is generated from the Android launcher icon; publish it with `uv run --locked python scripts/publish_favicon.py ../gomode.dev` from the gomode checkout and never edit it by hand. Builds consume committed captures and never invoke the producer or download tools. Do not hand-edit generated captures.
+Go Mode produces native WebP captures in `e2e/screenshots/android` and glasses animations in `e2e/screenshots/glasses`; the page shows a still of the latter as `/screenshots/glasses-<scene>.webp`. `GLASSES_FRAMES` in `scripts/publish_screenshots.py` selects the frame. Real host frontend captures come from caic’s `e2e/screenshots/frontend` and mddb’s `e2e/screenshots/docs`; these use sample data from their screenshot suites. Publish the captures `public/index.html` references with `uv run --locked python scripts/publish_screenshots.py` from this website checkout. `public/favicon.svg` is generated from the Android launcher icon; publish it with `uv run --locked python scripts/publish_favicon.py ../gomode.dev` from the gomode checkout and never edit it by hand. Builds consume committed captures and never invoke the producer or download tools. Do not hand-edit generated captures.
 
 <!-- BEGIN FILE INDEX -->
 ## File Index
