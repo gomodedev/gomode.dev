@@ -1,7 +1,6 @@
 # pnpm workspace configuration.
 allowBuilds:
   esbuild: true
-  sharp: true
   workerd: true
 minimumReleaseAge: 11520
 minimumReleaseAgeIgnoreMissingTime: false
