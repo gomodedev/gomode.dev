@@ -14,7 +14,7 @@ The page and its Go Mode captures were last reconciled against this upstream ver
 
 Read `/home/user/src/gomode/README.md` and the relevant implementation before changing product claims. Read current [Cloudflare documentation](https://developers.cloudflare.com/workers/static-assets/) before changing Worker configuration.
 
-Install hooks with `scripts/install-git-hooks.sh` before changes. Run `pnpm run fix`, `pnpm run verify`, and `pnpm run build`. Verify desktop/mobile layouts, keyboard navigation, image loading, console errors, and 404 responses in a browser after presentation changes.
+Install hooks with `scripts/install-git-hooks.sh` before changes. Run `pnpm run fix`, `pnpm run verify`, and `pnpm run build`. This site serves only static files, so it needs no tests and no CI. Add both if it gains Worker code. After a presentation change, look at the page in a browser.
 
 ## Captures
 

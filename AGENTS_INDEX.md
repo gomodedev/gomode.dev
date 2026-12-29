@@ -4,8 +4,7 @@ Generated from first-line comments by `scripts/update_agents_file_index.py`. Do 
 
 - `AGENTS.md`: Go Mode product website
 - `README.md`: gomode.dev
-- `playwright.config.ts`: Desktop and mobile browser acceptance against the production static website.
-- `pnpm-workspace.yaml`: pnpm allowed build scripts.
+- `pnpm-workspace.yaml`: pnpm workspace configuration.
 - `public/screenshots.js`: Keep full-size links in sync with the image selected by each responsive picture.
 - `public/style.css`: Go Mode landing page foundations, responsive product sections, and real host and native capture galleries.
 - `pyproject.toml`: Python tool environment and Ruff configuration for repository scripts.
@@ -14,4 +13,3 @@ Generated from first-line comments by `scripts/update_agents_file_index.py`. Do 
 - `scripts/install-git-hooks.sh`: Configures this checkout to run the repository's versioned Git hooks.
 - `scripts/publish_screenshots.py`: Import this website’s referenced Android, caic, and mddb screenshots from their owning repositories.
 - `scripts/update_agents_file_index.py`: AGENTS_INDEX.md generation, first-line topic validation
-- `tests/site.spec.ts`: Browser acceptance for Go Mode product navigation, host and native captures, keyboard access, and real 404s.

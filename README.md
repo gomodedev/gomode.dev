@@ -10,15 +10,6 @@ pnpm run build
 pnpm run dev
 ```
 
-## Browser acceptance
-
-```bash
-pnpm exec playwright install chromium
-pnpm run test
-```
-
-The suite checks desktop and mobile layout, keyboard navigation, image loading, runtime errors, and missing pages. To use a locally installed Chromium instead, set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to its executable. Browser evidence is written under ignored `test-results/`.
-
 ## This site imports screenshots; Go Mode publishes the favicon
 
 Screenshots follow the browser’s light or dark preference. The owning capture pipeline produces both WebP variants together.

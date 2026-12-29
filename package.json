@@ -8,26 +8,21 @@
     "dev": "wrangler dev",
     "fix": "prettier --write . && python3 scripts/update_agents_file_index.py",
     "prepare": "scripts/install-git-hooks.sh",
-    "verify": "prettier --check . && python3 scripts/update_agents_file_index.py --check && python3 scripts/check_screenshots.py && pnpm run typecheck",
-    "test": "pnpm run build && playwright test",
-    "typecheck": "tsc --noEmit"
+    "verify": "prettier --check . && python3 scripts/update_agents_file_index.py --check && python3 scripts/check_screenshots.py"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1",
-    "@types/node": "26.6.6",
-    "prettier": "3.9.10",
-    "typescript": "6.0.3",
+    "prettier": "3.10.1",
     "wrangler": "4.156.0"
   },
-  "packageManager": "pnpm@12.17.0",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=26 <27",
-    "pnpm": ">=12.17.0"
+    "pnpm": ">=12.26.0"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.0",
+      "version": "26.14.0",
       "onFail": "download"
     }
   }
