@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- Go Mode link preview card, rendered by scripts/render_social.sh to public/social/og.png. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Go Mode link preview card</title>
+    <link rel="stylesheet" href="../public/style.css" />
+    <style>
+      body {
+        padding: 64px;
+        overflow: hidden;
+      }
+      .name {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        font-size: 44px;
+        font-weight: 700;
+      }
+      h1 {
+        margin: 56px 0 28px;
+        font-size: 88px;
+        line-height: 1.08;
+        letter-spacing: -0.045em;
+      }
+      p {
+        width: 470px;
+        color: var(--muted);
+        font-size: 27px;
+        line-height: 1.4;
+      }
+      .device {
+        position: absolute;
+        top: 34px;
+        right: 110px;
+        width: 330px;
+        border: 9px solid var(--device-frame);
+        border-radius: 40px;
+        box-shadow: 0 12px 48px rgb(16 24 40 / 0.22);
+      }
+      /* The status bar of a native capture; the web app's own capture starts below it. */
+      .status {
+        height: 32px;
+        background: url("../public/screenshots/connections-light.webp") 50% 8px / 88% no-repeat;
+      }
+      .screen {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="name"><img src="../public/favicon.svg" width="68" height="68" alt="" />Go Mode</div>
+    <h1>Your app.<br /><em>Hands free.</em></h1>
+    <p>Add voice and an Android app to your web app.</p>
+    <div class="device">
+      <div class="status"></div>
+      <img src="../public/screenshots/caic-mobile-light.webp" alt="" class="screen" />
+    </div>
+  </body>
+</html>

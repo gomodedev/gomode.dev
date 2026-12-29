@@ -25,6 +25,18 @@ Importing screenshots requires sibling `gomode`, `caic`, and `mddb` checkouts. T
 
 `public/screenshots` then holds exactly the referenced captures; Git restores it if a copy is interrupted. `pnpm run verify` checks that the committed images match the page references. Site builds do not download browsers, build an APK, or require a sibling checkout.
 
+## Link previews
+
+`social/card.html` is the source of `public/social/og.png` (1200×630), the image that a shared link shows. docs.gomode.dev uses the same file. X draws the page title over the bottom left corner, so keep text out of it. After changing the card, the captures it shows, the palette, or the icon, render it with Google Chrome:
+
+```bash
+scripts/render_social.sh
+```
+
+The same Chrome version and system fonts give a byte-identical file. The committed image uses Chrome 159 and DejaVu Sans.
+
+[Facebook caches images by URL](https://developers.facebook.com/docs/sharing/webmasters/images/). To replace the published image, add or increase a `?v=2` suffix on its URL in this site and in docs.gomode.dev.
+
 ## Deployment
 
 The asset-only Worker is named **gomode-dev**. Connect this repository’s `main` branch to it in Cloudflare Workers Builds. Use:
