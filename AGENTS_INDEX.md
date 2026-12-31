@@ -11,6 +11,7 @@ Generated from first-line comments by `scripts/update_agents_file_index.py`. Do 
 - `scripts/check-staged.sh`: Checks that the staged snapshot has a current AGENTS_INDEX.md.
 - `scripts/check_screenshots.py`: Own screenshot references and WebP validation, and check this site's committed capture inventory.
 - `scripts/install-git-hooks.sh`: Configures this checkout to run the repository's versioned Git hooks.
+- `scripts/lint_binaries.py`: Lint git-tracked files for unexpected binary data and executable files.
 - `scripts/publish_screenshots.py`: Import this website’s referenced Android, caic, and mddb screenshots from their owning repositories.
 - `scripts/render_social.sh`: Renders social/card.html to the PNG link preview public/social/og.png, in the light palette, with Google Chrome.
 - `scripts/update_agents_file_index.py`: AGENTS_INDEX.md generation, first-line topic validation

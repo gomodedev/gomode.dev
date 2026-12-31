@@ -8,7 +8,7 @@
     "dev": "wrangler dev",
     "fix": "prettier --write . && python3 scripts/update_agents_file_index.py",
     "prepare": "scripts/install-git-hooks.sh",
-    "verify": "prettier --check . && python3 scripts/update_agents_file_index.py --check && python3 scripts/check_screenshots.py"
+    "verify": "prettier --check . && python3 scripts/lint_binaries.py && python3 scripts/update_agents_file_index.py --check && python3 scripts/check_screenshots.py"
   },
   "devDependencies": {
     "prettier": "3.10.1",
