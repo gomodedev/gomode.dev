@@ -6,7 +6,8 @@ Generated from first-line comments by `scripts/update_agents_file_index.py`. Do 
 - `README.md`: gomode.dev
 - `pnpm-workspace.yaml`: pnpm workspace configuration.
 - `public/screenshots.js`: Keep full-size links in sync with the image selected by each responsive picture.
-- `public/style.css`: Go Mode landing page foundations, responsive product sections, and real host and native capture galleries.
+- `public/style.css`: Go Mode landing page foundations, product tour player, responsive product sections, and real host and native capture galleries.
+- `public/tour.js`: Play the product tour once while in view, until the visitor takes over: AV1 outside Safari, hls.js without HLS.
 - `pyproject.toml`: Python tool environment and Ruff configuration for repository scripts.
 - `scripts/check-staged.sh`: Checks that the staged snapshot has a current AGENTS_INDEX.md.
 - `scripts/check_screenshots.py`: Own screenshot references and WebP validation, and check this site's committed capture inventory.

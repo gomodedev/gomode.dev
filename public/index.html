@@ -31,6 +31,20 @@
       content="Your app. Hands free. A phone with five coding tasks above the Go Mode voice controls"
     />
     <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      as="image"
+      href="/videos/tour-light-poster.webp"
+      fetchpriority="high"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/videos/tour-dark-poster.webp"
+      fetchpriority="high"
+      media="(prefers-color-scheme: dark)"
+    />
     <link rel="stylesheet" href="/style.css" />
     <script type="application/ld+json">
       {
@@ -78,21 +92,36 @@
           </div>
           <p class="fine">Web and Android clients. Voice gateway for Windows, macOS, and Linux.</p>
         </div>
-        <figure class="hero-device">
-          <div class="phone">
-            <a class="capture-link" href="/screenshots/caic-mobile-light.webp" target="_blank" rel="noopener">
-              <picture
-                ><source media="(prefers-color-scheme: dark)" srcset="/screenshots/caic-mobile-dark.webp" />
-                <img
-                  src="/screenshots/caic-mobile-light.webp"
-                  width="390"
-                  height="844"
-                  alt="A Go Mode voice session in caic's mobile web frontend. Asked about the rate limiting task, the assistant reports that task 1 is still running. Asked to start a task, it creates task 5, which appears highlighted in the numbered task list."
-                  fetchpriority="high"
-              /></picture>
-            </a>
-          </div>
-          <figcaption>A voice session in caic’s mobile web frontend: check a task, start another.</figcaption>
+        <figure class="tour">
+          <!-- gomode's scripts/tour_video.py renders these files. Without tour.js, browsers with HLS play H.264. -->
+          <video
+            id="tour"
+            controls
+            muted
+            playsinline
+            preload="none"
+            aria-label="Tour of Go Mode on a phone: one voice call reports on a coding agent in caic, switches to mddb, and checks off an item on a page"
+          >
+            <source
+              src="/videos/tour-dark-h264.m3u8"
+              type="application/vnd.apple.mpegurl"
+              media="(prefers-color-scheme: dark)"
+            />
+            <source src="/videos/tour-light-h264.m3u8" type="application/vnd.apple.mpegurl" />
+          </video>
+          <button id="tour-toggle" class="tour-toggle" type="button" hidden>
+            <svg data-state="play" viewBox="0 -960 960 960" aria-hidden="true">
+              <path d="M320-200v-560l440 280-440 280Z" />
+            </svg>
+            <svg data-state="pause" viewBox="0 -960 960 960" aria-hidden="true">
+              <path d="M560-200v-560h160v560H560Zm-320 0v-560h160v560H240Z" />
+            </svg>
+            <svg data-state="replay" viewBox="0 -960 960 960" aria-hidden="true">
+              <path
+                d="M480-80q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T120-440h80q0 117 81.5 198.5T480-160q117 0 198.5-81.5T760-440q0-117-81.5-198.5T480-720h-6l62 62-56 58-160-160 160-160 56 58-62 62h6q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-440q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T480-80Z"
+              />
+            </svg>
+          </button>
         </figure>
       </section>
       <section class="features wrap" aria-label="Go Mode capabilities">
@@ -349,5 +378,6 @@
       </nav>
     </footer>
     <script type="module" src="/screenshots.js"></script>
+    <script type="module" src="/tour.js"></script>
   </body>
 </html>

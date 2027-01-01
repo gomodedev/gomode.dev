@@ -1,0 +1,15 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:0
+#EXT-X-PLAYLIST-TYPE:VOD
+#EXT-X-MAP:URI="tour-light-av1-init.mp4"
+#EXTINF:6.000000,
+tour-light-av1-0.m4s
+#EXTINF:6.000000,
+tour-light-av1-1.m4s
+#EXTINF:6.000000,
+tour-light-av1-2.m4s
+#EXTINF:3.800000,
+tour-light-av1-3.m4s
+#EXT-X-ENDLIST

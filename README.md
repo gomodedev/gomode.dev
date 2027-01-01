@@ -25,6 +25,18 @@ Importing screenshots requires sibling `gomode`, `caic`, and `mddb` checkouts. T
 
 `public/screenshots` then holds exactly the referenced captures; Git restores it if a copy is interrupted. `pnpm run verify` checks that the committed images match the page references. Site builds do not download browsers, build an APK, or require a sibling checkout.
 
+## Product tour video
+
+`public/videos/` holds the tour that Go Mode's `scripts/tour_video.py` renders from the Android app, with real caic and mddb servers, in both themes. The files are HLS: H.264 for Safari and AV1 for other browsers. `public/tour.js` picks one, and loads hls.js in browsers without HLS, such as Firefox. Preview a change with `--draft` in another directory, and commit only final renders, since each one stays in the history:
+
+```bash
+(cd ../gomode && make android-start-emulator)
+(cd ../gomode && uv run --locked python scripts/tour_video.py ../gomode.dev/public/videos)
+(cd ../gomode && make android-stop-emulator)
+```
+
+caic.xyz and mddb.app use the same player, with a landscape and a portrait video. Change `public/tour.js` in all three sites together. To update hls.js, copy `dist/hls.light.min.mjs` and `LICENSE` from its npm package into `public/vendor/`, and change the version in the file name and in `public/tour.js`.
+
 ## Link previews
 
 `social/card.html` is the source of `public/social/og.png` (1200×630), the image that a shared link shows. docs.gomode.dev uses the same file. X draws the page title over the bottom left corner, so keep text out of it. After changing the card, the captures it shows, the palette, or the icon, render it with Google Chrome:

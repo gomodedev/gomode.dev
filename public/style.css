@@ -1,4 +1,4 @@
-/* Go Mode landing page foundations, responsive product sections, and real host and native capture galleries. */
+/* Go Mode landing page foundations, product tour player, responsive product sections, and real host and native capture galleries. */
 :root {
   color-scheme: light dark;
   --paper: #f4f8fb;
@@ -165,23 +165,64 @@ h1 em {
   color: var(--muted);
   margin-top: 22px;
 }
-.hero-device {
-  margin: 0;
-  display: grid;
-  justify-items: center;
+.tour {
+  width: min(100%, 340px);
+  margin: 0 auto;
 }
-.phone {
-  width: min(100%, 276px);
-  border: 7px solid var(--device-frame);
-  border-radius: 32px;
-  background: var(--device-frame);
-  box-shadow: 20px 24px 0 var(--surface);
+/* Beside the headline, keep the conversation at the bottom of the phone above the fold of a short window. */
+@media (min-width: 561px) {
+  .tour {
+    width: min(100%, clamp(280px, (100svh - 192px) * 390 / 876, 340px));
+  }
 }
-.phone img {
-  border-radius: 24px;
+/* The poster is a background because the poster attribute cannot depend on the theme. */
+.tour video {
   display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 390 / 876;
+  background: url("/videos/tour-light-poster.webp") center / cover;
+}
+/* In fullscreen, the poster would show around the video. */
+.tour video.loaded {
+  background: none;
+}
+@media (prefers-color-scheme: dark) {
+  .tour video {
+    background-image: url("/videos/tour-dark-poster.webp");
+  }
+}
+/* Below the phone: over it, it would cover the app's microphone button. */
+.tour-toggle {
+  display: block;
+  margin: 8px auto 0;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 0;
+  border-radius: 50%;
+  color: var(--on-brand);
+  background: var(--brand);
+  cursor: pointer;
+}
+/* Keep its space, so that the page does not move when the script shows it. */
+.tour-toggle[hidden] {
+  visibility: hidden;
+}
+.tour-toggle:hover {
+  background: var(--brand-strong);
+}
+.tour-toggle:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 5px;
+}
+.tour-toggle svg {
+  display: none;
+  fill: currentcolor;
+}
+.tour-toggle[data-state="play"] [data-state="play"],
+.tour-toggle[data-state="pause"] [data-state="pause"],
+.tour-toggle[data-state="replay"] [data-state="replay"] {
+  display: block;
 }
 figcaption {
   font-size: 12px;
@@ -366,9 +407,6 @@ footer nav {
   .lead {
     font-size: 17px;
   }
-  .hero-device .phone {
-    width: 220px;
-  }
   .features {
     gap: 24px;
   }
@@ -404,9 +442,6 @@ footer nav {
   }
   .hero-copy {
     max-width: 440px;
-  }
-  .hero-device .phone {
-    width: 244px;
   }
   .features {
     grid-template-columns: 1fr;

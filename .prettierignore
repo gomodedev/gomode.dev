@@ -5,3 +5,5 @@ AGENTS.md
 AGENTS_INDEX.md
 pnpm-lock.yaml
 public/screenshots/
+# Third-party files stay byte-identical to their releases.
+public/vendor/
